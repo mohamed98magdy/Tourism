@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TourismPro</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Include Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-globe-americas me-2"></i>TourismPro
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(52, 152, 219, 0.7), rgba(46, 204, 113, 0.7)), url('assets/images/fgJaE3HLoS4V.jpg'); background-size: cover; background-position: center; height: 60vh;">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Contact Us</h1>
+                <p>We're here to help you plan your perfect adventure</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Contact Form -->
+    <section class="section wireframe-section fade-in" data-section="Contact Form">
+        <div class="container">
+            <h2 class="section-title">Send Us a Message</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="firstName" class="form-label">First Name *</label>
+                                        <input type="text" class="form-control" id="firstName" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="lastName" class="form-label">Last Name *</label>
+                                        <input type="text" class="form-control" id="lastName" required>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone">
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="country" class="form-label">Country</label>
+                                        <select class="form-select" id="country">
+                                            <option selected>Select your country...</option>
+                                            <option value="us">United States</option>
+                                            <option value="ca">Canada</option>
+                                            <option value="uk">United Kingdom</option>
+                                            <option value="au">Australia</option>
+                                            <option value="de">Germany</option>
+                                            <option value="fr">France</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="inquiryType" class="form-label">Inquiry Type *</label>
+                                        <select class="form-select" id="inquiryType" required>
+                                            <option selected>Choose inquiry type...</option>
+                                            <option value="general">General Information</option>
+                                            <option value="booking">Tour Booking</option>
+                                            <option value="custom">Custom Tour Request</option>
+                                            <option value="group">Group Booking</option>
+                                            <option value="support">Customer Support</option>
+                                            <option value="partnership">Partnership</option>
+                                            <option value="media">Media Inquiry</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject *</label>
+                                    <input type="text" class="form-control" id="subject" required placeholder="Brief description of your inquiry">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="message" rows="6" required placeholder="Please provide details about your inquiry, including preferred travel dates, destinations of interest, group size, and any special requirements..."></textarea>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter">
+                                        <label class="form-check-label" for="newsletter">
+                                            Subscribe to our newsletter for travel tips, special offers, and destination updates
+                                        </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="privacy" required>
+                                        <label class="form-check-label" for="privacy">
+                                            I agree to the <a href="#" class="text-primary">Privacy Policy</a> and <a href="#" class="text-primary">Terms of Service</a> *
+                                        </label>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Direct Contact Info -->
+    <section class="section wireframe-section fade-in" data-section="Direct Contact Info">
+        <div class="container">
+            <h2 class="section-title">Get in Touch Directly</h2>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100 hover-scale">
+                        <div class="card-body">
+                            <i class="fas fa-phone fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Call Us</h5>
+                            <p class="card-text">
+                                <strong>Main Office:</strong><br>
+                                +1 (555) 123-4567<br><br>
+                                <strong>Toll-Free:</strong><br>
+                                1-800-TOURISM<br><br>
+                                <strong>International:</strong><br>
+                                +1 (555) 123-4567
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100 hover-scale">
+                        <div class="card-body">
+                            <i class="fas fa-envelope fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Email Us</h5>
+                            <p class="card-text">
+                                <strong>General:</strong><br>
+                                info@tourismpro.com<br><br>
+                                <strong>Bookings:</strong><br>
+                                bookings@tourismpro.com<br><br>
+                                <strong>Support:</strong><br>
+                                support@tourismpro.com
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100 hover-scale">
+                        <div class="card-body">
+                            <i class="fas fa-comments fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Live Chat</h5>
+                            <p class="card-text">
+                                Chat with our travel experts in real-time for immediate assistance with your travel plans.
+                            </p>
+                            <button class="btn btn-primary mt-3">Start Chat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100 hover-scale">
+                        <div class="card-body">
+                            <i class="fas fa-video fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Video Call</h5>
+                            <p class="card-text">
+                                Schedule a video consultation with our travel specialists for personalized trip planning.
+                            </p>
+                            <button class="btn btn-primary mt-3">Schedule Call</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Office Locations -->
+    <section class="section wireframe-section fade-in" data-section="Office Locations">
+        <div class="container">
+            <h2 class="section-title">Our Office Locations</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="assets/images/fgJaE3HLoS4V.jpg" class="card-img-top" alt="San Francisco Office">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-map-marker-alt text-primary me-2"></i>San Francisco (Headquarters)
+                            </h5>
+                            <p class="card-text">
+                                <strong>Address:</strong><br>
+                                123 Travel Street, Suite 500<br>
+                                San Francisco, CA 94102<br>
+                                United States<br><br>
+                                <strong>Hours:</strong><br>
+                                Mon-Fri: 9:00 AM - 6:00 PM PST<br>
+                                Sat: 10:00 AM - 4:00 PM PST<br>
+                                Sun: Closed
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="assets/images/1WQplDgIPEcM.jpg" class="card-img-top" alt="New York Office">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-map-marker-alt text-primary me-2"></i>New York
+                            </h5>
+                            <p class="card-text">
+                                <strong>Address:</strong><br>
+                                456 Broadway, Floor 12<br>
+                                New York, NY 10013<br>
+                                United States<br><br>
+                                <strong>Hours:</strong><br>
+                                Mon-Fri: 9:00 AM - 6:00 PM EST<br>
+                                Sat: 10:00 AM - 4:00 PM EST<br>
+                                Sun: Closed
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="assets/images/D26doCMWm1g6.jpg" class="card-img-top" alt="London Office">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-map-marker-alt text-primary me-2"></i>London
+                            </h5>
+                            <p class="card-text">
+                                <strong>Address:</strong><br>
+                                789 Oxford Street<br>
+                                London W1C 1DX<br>
+                                United Kingdom<br><br>
+                                <strong>Hours:</strong><br>
+                                Mon-Fri: 9:00 AM - 6:00 PM GMT<br>
+                                Sat: 10:00 AM - 4:00 PM GMT<br>
+                                Sun: Closed
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Social Media Links -->
+    <section class="section wireframe-section fade-in" data-section="Social Media Links">
+        <div class="container">
+            <h2 class="section-title">Connect With Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <p class="lead mb-4">Follow us on social media for travel inspiration, tips, and exclusive offers</p>
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <a href="#" class="text-decoration-none">
+                                <div class="card social-card hover-scale">
+                                    <div class="card-body text-center">
+                                        <i class="fab fa-facebook fa-3x text-primary mb-3"></i>
+                                        <h5>Facebook</h5>
+                                        <p class="small">Daily travel inspiration and community</p>
+                                        <span class="badge bg-primary">25K Followers</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <a href="#" class="text-decoration-none">
+                                <div class="card social-card hover-scale">
+                                    <div class="card-body text-center">
+                                        <i class="fab fa-instagram fa-3x text-danger mb-3"></i>
+                                        <h5>Instagram</h5>
+                                        <p class="small">Stunning travel photography</p>
+                                        <span class="badge bg-danger">45K Followers</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <a href="#" class="text-decoration-none">
+                                <div class="card social-card hover-scale">
+                                    <div class="card-body text-center">
+                                        <i class="fab fa-twitter fa-3x text-info mb-3"></i>
+                                        <h5>Twitter</h5>
+                                        <p class="small">Travel news and quick tips</p>
+                                        <span class="badge bg-info">18K Followers</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <a href="#" class="text-decoration-none">
+                                <div class="card social-card hover-scale">
+                                    <div class="card-body text-center">
+                                        <i class="fab fa-youtube fa-3x text-danger mb-3"></i>
+                                        <h5>YouTube</h5>
+                                        <p class="small">Travel vlogs and destination guides</p>
+                                        <span class="badge bg-danger">32K Subscribers</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Live Chat Option -->
+    <section class="section wireframe-section fade-in" data-section="Live Chat Option">
+        <div class="container">
+            <h2 class="section-title">Need Immediate Help?</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card bg-primary text-white">
+                        <div class="card-body text-center p-5">
+                            <i class="fas fa-headset fa-4x mb-4"></i>
+                            <h3>24/7 Customer Support</h3>
+                            <p class="lead">Our travel experts are available around the clock to assist you with any questions or emergencies during your trip.</p>
+                            <div class="row mt-4">
+                                <div class="col-md-4 mb-3">
+                                    <button class="btn btn-light btn-lg w-100">
+                                        <i class="fas fa-comments me-2"></i>Live Chat
+                                    </button>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <button class="btn btn-outline-light btn-lg w-100">
+                                        <i class="fas fa-phone me-2"></i>Call Now
+                                    </button>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <button class="btn btn-outline-light btn-lg w-100">
+                                        <i class="fas fa-envelope me-2"></i>Email
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="mt-3 mb-0">
+                                <small>Average response time: 2 minutes for chat, 1 hour for email</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: FAQ General -->
+    <section class="section wireframe-section fade-in" data-section="FAQ General">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                    How can I book a tour with TourismPro?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    You can book a tour through our website, by calling our booking hotline, visiting one of our offices, or through our mobile app. Our travel consultants are available to help you choose the perfect tour and handle all booking details.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                    What is your cancellation policy?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our cancellation policy varies by tour type and booking date. Generally, cancellations made 60+ days before departure receive a full refund minus processing fees. Please refer to your booking confirmation for specific terms.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                    Do you offer travel insurance?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, we highly recommend travel insurance and offer comprehensive coverage through our trusted partners. Insurance can protect you against trip cancellations, medical emergencies, and other unforeseen circumstances.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+                                    Can you help with visa requirements?
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! Our travel consultants provide detailed visa information and can assist with the application process. We also partner with visa services to make the process as smooth as possible for our travelers.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5">
+                                    What safety measures do you have in place?
+                                </button>
+                            </h2>
+                            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Safety is our top priority. We maintain comprehensive safety protocols, work with certified local guides, provide 24/7 emergency support, and regularly update our safety procedures based on current conditions and best practices.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Business Hours -->
+    <section class="section wireframe-section fade-in" data-section="Business Hours">
+        <div class="container">
+            <h2 class="section-title">Business Hours</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-clock fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Customer Service</h5>
+                            <div class="schedule">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Monday - Friday:</span>
+                                    <span>8:00 AM - 8:00 PM</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Saturday:</span>
+                                    <span>9:00 AM - 6:00 PM</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Sunday:</span>
+                                    <span>10:00 AM - 4:00 PM</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span>Holidays:</span>
+                                    <span>Limited Hours</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-phone fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Emergency Support</h5>
+                            <div class="schedule">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>24/7 Hotline:</span>
+                                    <span>+1 (555) 987-6543</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>WhatsApp:</span>
+                                    <span>+1 (555) 987-6543</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Email:</span>
+                                    <span>emergency@tourismpro.com</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span>Response Time:</span>
+                                    <span>Within 30 minutes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-calendar fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Office Visits</h5>
+                            <div class="schedule">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Walk-ins Welcome:</span>
+                                    <span>Mon-Fri 9-5</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Appointments:</span>
+                                    <span>Recommended</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Consultation:</span>
+                                    <span>Free</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span>Book Online:</span>
+                                    <span>Available 24/7</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Emergency Contact -->
+    <section class="section wireframe-section fade-in" data-section="Emergency Contact">
+        <div class="container">
+            <h2 class="section-title">Emergency Contact Information</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="alert alert-danger" role="alert">
+                        <h4 class="alert-heading">
+                            <i class="fas fa-exclamation-triangle me-2"></i>Emergency Situations
+                        </h4>
+                        <p>If you are experiencing a travel emergency or urgent situation while on one of our tours, please contact us immediately using the information below.</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6><i class="fas fa-phone me-2"></i>Emergency Hotline</h6>
+                                <p class="mb-2"><strong>+1 (555) 987-6543</strong></p>
+                                <p class="small">Available 24/7 worldwide</p>
+                            </div>
+                            <div class="col-md-6">
+                                <h6><i class="fab fa-whatsapp me-2"></i>WhatsApp Emergency</h6>
+                                <p class="mb-2"><strong>+1 (555) 987-6543</strong></p>
+                                <p class="small">Text or call via WhatsApp</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card mt-4">
+                        <div class="card-body">
+                            <h5 class="card-title">Regional Emergency Contacts</h5>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <h6>Europe & UK</h6>
+                                    <p class="mb-1">Phone: +44 20 7946 0958</p>
+                                    <p class="small">Local time: GMT/BST</p>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <h6>Asia Pacific</h6>
+                                    <p class="mb-1">Phone: +65 6789 0123</p>
+                                    <p class="small">Local time: SGT</p>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <h6>Americas</h6>
+                                    <p class="mb-1">Phone: +1 (555) 987-6543</p>
+                                    <p class="small">Local time: PST/EST</p>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <h6>Africa & Middle East</h6>
+                                    <p class="mb-1">Phone: +27 11 123 4567</p>
+                                    <p class="small">Local time: SAST</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Newsletter Signup -->
+    <section class="section wireframe-section fade-in" data-section="Newsletter Signup">
+        <div class="container">
+            <h2 class="section-title">Stay Connected</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card bg-gradient" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));">
+                        <div class="card-body text-white text-center p-5">
+                            <i class="fas fa-envelope-open fa-4x mb-4"></i>
+                            <h3>Subscribe to Our Newsletter</h3>
+                            <p class="lead">Get the latest travel tips, destination guides, exclusive offers, and insider secrets delivered to your inbox.</p>
+                            
+                            <form class="newsletter-form mt-4">
+                                <div class="row justify-content-center">
+                                    <div class="col-md-8">
+                                        <div class="input-group input-group-lg">
+                                            <input type="email" class="form-control" placeholder="Enter your email address" required>
+                                            <button class="btn btn-light" type="submit">
+                                                <i class="fas fa-paper-plane me-2"></i>Subscribe
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                            
+                            <div class="row mt-4 text-center">
+                                <div class="col-md-4">
+                                    <i class="fas fa-map-marked-alt fa-2x mb-2"></i>
+                                    <h6>Destination Guides</h6>
+                                    <p class="small">Insider tips and hidden gems</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <i class="fas fa-tag fa-2x mb-2"></i>
+                                    <h6>Exclusive Offers</h6>
+                                    <p class="small">Special discounts for subscribers</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <i class="fas fa-calendar fa-2x mb-2"></i>
+                                    <h6>Travel Calendar</h6>
+                                    <p class="small">Best times to visit destinations</p>
+                                </div>
+                            </div>
+                            
+                            <p class="mt-4 mb-0">
+                                <small>Join 50,000+ travelers who trust TourismPro for their adventures. Unsubscribe anytime.</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5><i class="fas fa-globe-americas me-2"></i>TourismPro</h5>
+                    <p>Your trusted partner for unforgettable travel experiences.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="tours.html">Tours</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Group Tours</a></li>
+                        <li><a href="#">Private Tours</a></li>
+                        <li><a href="#">Adventure Travel</a></li>
+                        <li><a href="#">Cultural Experiences</a></li>
+                        <li><a href="#">Custom Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>123 Travel Street, City</li>
+                        <li><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope me-2"></i>info@tourismpro.com</li>
+                        <li><i class="fas fa-clock me-2"></i>Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 TourismPro. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="me-3">Privacy Policy</a>
+                    <a href="#" class="me-3">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+

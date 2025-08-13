@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - TourismPro</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Include Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-globe-americas me-2"></i>TourismPro
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(52, 152, 219, 0.7), rgba(46, 204, 113, 0.7)), url('assets/images/1WQplDgIPEcM.jpg'); background-size: cover; background-position: center; height: 60vh;">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Our Destinations</h1>
+                <p>Discover amazing places around the world with our carefully curated destination collection</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Region Filter -->
+    <section class="section wireframe-section fade-in" data-section="Region Filter">
+        <div class="container">
+            <h2 class="section-title">Filter by Region</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="btn-group-toggle d-flex flex-wrap justify-content-center gap-2" data-bs-toggle="buttons">
+                        <input type="radio" class="btn-check" name="region" id="all" checked>
+                        <label class="btn btn-outline-primary" for="all">All Regions</label>
+                        
+                        <input type="radio" class="btn-check" name="region" id="europe">
+                        <label class="btn btn-outline-primary" for="europe">Europe</label>
+                        
+                        <input type="radio" class="btn-check" name="region" id="asia">
+                        <label class="btn btn-outline-primary" for="asia">Asia</label>
+                        
+                        <input type="radio" class="btn-check" name="region" id="americas">
+                        <label class="btn btn-outline-primary" for="americas">Americas</label>
+                        
+                        <input type="radio" class="btn-check" name="region" id="africa">
+                        <label class="btn btn-outline-primary" for="africa">Africa</label>
+                        
+                        <input type="radio" class="btn-check" name="region" id="oceania">
+                        <label class="btn btn-outline-primary" for="oceania">Oceania</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Destination Grid -->
+    <section class="section wireframe-section fade-in" data-section="Destination Grid">
+        <div class="container">
+            <h2 class="section-title">All Destinations</h2>
+            <div class="row" id="destinationGrid">
+                <div class="col-lg-4 col-md-6 mb-4" data-region="europe">
+                    <div class="card hover-scale">
+                        <img src="assets/images/fgJaE3HLoS4V.jpg" class="card-img-top" alt="Paris, France">
+                        <div class="card-body">
+                            <h5 class="card-title">Paris, France</h5>
+                            <p class="card-text">The City of Light offers romance, culture, and world-class cuisine.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-primary">Europe</span>
+                                <small class="text-muted">From $1,299</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4" data-region="asia">
+                    <div class="card hover-scale">
+                        <img src="assets/images/D26doCMWm1g6.jpg" class="card-img-top" alt="Tokyo, Japan">
+                        <div class="card-body">
+                            <h5 class="card-title">Tokyo, Japan</h5>
+                            <p class="card-text">Experience the perfect blend of traditional culture and modern innovation.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-secondary">Asia</span>
+                                <small class="text-muted">From $1,599</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4" data-region="americas">
+                    <div class="card hover-scale">
+                        <img src="assets/images/3uXJLT6AWv8u.jpg" class="card-img-top" alt="Machu Picchu, Peru">
+                        <div class="card-body">
+                            <h5 class="card-title">Machu Picchu, Peru</h5>
+                            <p class="card-text">Discover the ancient Incan citadel high in the Andes Mountains.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">Americas</span>
+                                <small class="text-muted">From $899</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4" data-region="africa">
+                    <div class="card hover-scale">
+                        <img src="assets/images/RABITN0XZQ2O.jpg" class="card-img-top" alt="Serengeti, Tanzania">
+                        <div class="card-body">
+                            <h5 class="card-title">Serengeti, Tanzania</h5>
+                            <p class="card-text">Witness the Great Migration and incredible wildlife in their natural habitat.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning">Africa</span>
+                                <small class="text-muted">From $2,199</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4" data-region="oceania">
+                    <div class="card hover-scale">
+                        <img src="assets/images/1WQplDgIPEcM.jpg" class="card-img-top" alt="Sydney, Australia">
+                        <div class="card-body">
+                            <h5 class="card-title">Sydney, Australia</h5>
+                            <p class="card-text">Explore iconic landmarks and beautiful beaches in Australia's largest city.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-info">Oceania</span>
+                                <small class="text-muted">From $1,799</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4" data-region="europe">
+                    <div class="card hover-scale">
+                        <img src="assets/images/fgJaE3HLoS4V.jpg" class="card-img-top" alt="Santorini, Greece">
+                        <div class="card-body">
+                            <h5 class="card-title">Santorini, Greece</h5>
+                            <p class="card-text">Experience stunning sunsets and white-washed buildings overlooking the Aegean Sea.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-primary">Europe</span>
+                                <small class="text-muted">From $1,099</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Featured Destination -->
+    <section class="section wireframe-section fade-in" data-section="Featured Destination">
+        <div class="container">
+            <h2 class="section-title">Featured Destination: Bali, Indonesia</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="assets/images/D26doCMWm1g6.jpg" alt="Bali, Indonesia" class="img-fluid rounded hover-scale">
+                </div>
+                <div class="col-lg-6">
+                    <h3>The Island of Gods</h3>
+                    <p class="lead">Bali offers a perfect blend of spiritual culture, stunning landscapes, and tropical paradise.</p>
+                    <p>From ancient temples and rice terraces to pristine beaches and vibrant coral reefs, Bali provides an unforgettable experience for every type of traveler. Immerse yourself in Balinese culture, enjoy world-class spa treatments, and taste incredible local cuisine.</p>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check text-success me-2"></i>Sacred temples and cultural sites</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Beautiful beaches and water sports</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Lush rice terraces and volcanic landscapes</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Authentic Balinese cuisine and cooking classes</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-lg">Explore Bali Tours</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Travel Tips -->
+    <section class="section wireframe-section fade-in" data-section="Travel Tips">
+        <div class="container">
+            <h2 class="section-title">Travel Tips for Different Destinations</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="fas fa-passport fa-2x text-primary mb-3"></i>
+                            <h5 class="card-title">Visa Requirements</h5>
+                            <p class="card-text">Check visa requirements well in advance. Some countries offer visa-on-arrival while others require pre-approval.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="fas fa-syringe fa-2x text-primary mb-3"></i>
+                            <h5 class="card-title">Health Precautions</h5>
+                            <p class="card-text">Research recommended vaccinations and health precautions for your destination. Carry a basic first aid kit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="fas fa-money-bill-wave fa-2x text-primary mb-3"></i>
+                            <h5 class="card-title">Currency Exchange</h5>
+                            <p class="card-text">Familiarize yourself with local currency and exchange rates. Notify your bank of travel plans to avoid card blocks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Seasonal Travel -->
+    <section class="section wireframe-section fade-in" data-section="Seasonal Travel">
+        <div class="container">
+            <h2 class="section-title">Best Times to Visit</h2>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-snowflake fa-3x text-info mb-3"></i>
+                            <h5 class="card-title">Winter (Dec-Feb)</h5>
+                            <p class="card-text">Perfect for: Southeast Asia, Australia, South America</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-seedling fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Spring (Mar-May)</h5>
+                            <p class="card-text">Perfect for: Japan, Europe, Mediterranean</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-sun fa-3x text-warning mb-3"></i>
+                            <h5 class="card-title">Summer (Jun-Aug)</h5>
+                            <p class="card-text">Perfect for: Northern Europe, Russia, Scandinavia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-leaf fa-3x text-danger mb-3"></i>
+                            <h5 class="card-title">Autumn (Sep-Nov)</h5>
+                            <p class="card-text">Perfect for: India, Nepal, East Coast USA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Adventure Travel -->
+    <section class="section wireframe-section fade-in" data-section="Adventure Travel">
+        <div class="container">
+            <h2 class="section-title">Adventure Destinations</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card hover-scale">
+                        <img src="assets/images/3uXJLT6AWv8u.jpg" class="card-img-top" alt="Mountain Climbing">
+                        <div class="card-body">
+                            <h5 class="card-title">Mountain Expeditions</h5>
+                            <p class="card-text">Challenge yourself with our mountain climbing and trekking adventures in the Himalayas, Andes, and Alps.</p>
+                            <a href="#" class="btn btn-primary">Explore Mountains</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card hover-scale">
+                        <img src="assets/images/RABITN0XZQ2O.jpg" class="card-img-top" alt="Water Sports">
+                        <div class="card-body">
+                            <h5 class="card-title">Water Adventures</h5>
+                            <p class="card-text">Dive into exciting water sports including scuba diving, white-water rafting, and deep-sea fishing.</p>
+                            <a href="#" class="btn btn-primary">Explore Waters</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Cultural Experiences -->
+    <section class="section wireframe-section fade-in" data-section="Cultural Experiences">
+        <div class="container">
+            <h2 class="section-title">Cultural Immersion</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 hover-scale">
+                        <img src="assets/images/1WQplDgIPEcM.jpg" class="card-img-top" alt="Local Festivals">
+                        <div class="card-body">
+                            <h5 class="card-title">Local Festivals</h5>
+                            <p class="card-text">Experience authentic local festivals and celebrations around the world.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 hover-scale">
+                        <img src="assets/images/fgJaE3HLoS4V.jpg" class="card-img-top" alt="Traditional Crafts">
+                        <div class="card-body">
+                            <h5 class="card-title">Traditional Crafts</h5>
+                            <p class="card-text">Learn traditional crafts and skills from local artisans and masters.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 hover-scale">
+                        <img src="assets/images/D26doCMWm1g6.jpg" class="card-img-top" alt="Culinary Tours">
+                        <div class="card-body">
+                            <h5 class="card-title">Culinary Tours</h5>
+                            <p class="card-text">Taste authentic local cuisine and learn cooking techniques from local chefs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Custom Tour Inquiry -->
+    <section class="section wireframe-section fade-in" data-section="Custom Tour Inquiry">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title">Plan Your Custom Journey</h2>
+                    <div class="card">
+                        <div class="card-body">
+                            <form>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="destination" class="form-label">Preferred Destination</label>
+                                        <select class="form-select" id="destination">
+                                            <option selected>Choose your destination...</option>
+                                            <option value="europe">Europe</option>
+                                            <option value="asia">Asia</option>
+                                            <option value="americas">Americas</option>
+                                            <option value="africa">Africa</option>
+                                            <option value="oceania">Oceania</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="duration" class="form-label">Trip Duration</label>
+                                        <select class="form-select" id="duration">
+                                            <option selected>Select duration...</option>
+                                            <option value="3-5">3-5 days</option>
+                                            <option value="6-10">6-10 days</option>
+                                            <option value="11-15">11-15 days</option>
+                                            <option value="16+">16+ days</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="budget" class="form-label">Budget Range</label>
+                                        <select class="form-select" id="budget">
+                                            <option selected>Select budget...</option>
+                                            <option value="budget">Budget ($500-1000)</option>
+                                            <option value="mid">Mid-range ($1000-2500)</option>
+                                            <option value="luxury">Luxury ($2500+)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="travelers" class="form-label">Number of Travelers</label>
+                                        <select class="form-select" id="travelers">
+                                            <option selected>Select travelers...</option>
+                                            <option value="1">Solo traveler</option>
+                                            <option value="2">Couple</option>
+                                            <option value="3-5">Small group (3-5)</option>
+                                            <option value="6+">Large group (6+)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="interests" class="form-label">Special Interests</label>
+                                    <textarea class="form-control" id="interests" rows="3" placeholder="Tell us about your interests, preferences, and any special requirements..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-lg w-100">Get Custom Quote</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: FAQ Destinations -->
+    <section class="section wireframe-section fade-in" data-section="FAQ Destinations">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                    How do I choose the right destination for me?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Consider your interests, budget, travel style, and the time of year you plan to travel. Our travel experts can help you choose the perfect destination based on your preferences.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                    What's included in the destination packages?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our packages typically include accommodation, guided tours, transportation, and some meals. Specific inclusions vary by destination and package type.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                    Can I customize my destination itinerary?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! We specialize in creating custom itineraries tailored to your interests, budget, and travel style. Contact us to discuss your preferences.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5><i class="fas fa-globe-americas me-2"></i>TourismPro</h5>
+                    <p>Your trusted partner for unforgettable travel experiences.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="tours.html">Tours</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Group Tours</a></li>
+                        <li><a href="#">Private Tours</a></li>
+                        <li><a href="#">Adventure Travel</a></li>
+                        <li><a href="#">Cultural Experiences</a></li>
+                        <li><a href="#">Custom Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>123 Travel Street, City</li>
+                        <li><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope me-2"></i>info@tourismpro.com</li>
+                        <li><i class="fas fa-clock me-2"></i>Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 TourismPro. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="me-3">Privacy Policy</a>
+                    <a href="#" class="me-3">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
